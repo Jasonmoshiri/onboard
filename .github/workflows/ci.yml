@@ -1,0 +1,48 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.11", "3.12", "3.13", "3.14"]
+        include:
+          - os: windows-latest
+            python: "3.14"
+          - os: macos-latest
+            python: "3.14"
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests (offline, a fake model server stands in)
+        run: python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: src
+      - name: Install and run the command line
+        run: |
+          python -m pip install .
+          onboard --version
+          mkdir -p ../run && cd ../run
+          onboard propose "$GITHUB_WORKSPACE/samples/export-excel.xlsx" --schema "$GITHUB_WORKSPACE/samples/crm-contacts.json"
+          onboard apply mapping.json "$GITHUB_WORKSPACE/samples/export-excel.xlsx" --schema "$GITHUB_WORKSPACE/samples/crm-contacts.json" --strict
+          head -3 clean.csv
+      - name: Benchmark (one problem per export)
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.14'
+        run: onboard bench --set single

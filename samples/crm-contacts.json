@@ -1,0 +1,103 @@
+{
+  "name": "crm-contacts",
+  "country": "US",
+  "currency": "USD",
+  "fields": [
+    {
+      "name": "customer_id",
+      "type": "id",
+      "required": true,
+      "unique": true
+    },
+    {
+      "name": "first_name",
+      "type": "first_name"
+    },
+    {
+      "name": "last_name",
+      "type": "last_name"
+    },
+    {
+      "name": "email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "name": "phone",
+      "type": "phone"
+    },
+    {
+      "name": "birth_date",
+      "type": "date",
+      "min": "1900-01-01",
+      "max": "2010-12-31",
+      "aliases": [
+        "born"
+      ]
+    },
+    {
+      "name": "signup_date",
+      "type": "date",
+      "min": "2005-01-01",
+      "max": "today",
+      "aliases": [
+        "customer since",
+        "joined",
+        "created"
+      ]
+    },
+    {
+      "name": "city",
+      "type": "city"
+    },
+    {
+      "name": "state",
+      "type": "us_state"
+    },
+    {
+      "name": "postal_code",
+      "type": "postal_code"
+    },
+    {
+      "name": "country",
+      "type": "country"
+    },
+    {
+      "name": "lifetime_value",
+      "type": "money",
+      "aliases": [
+        "total spend"
+      ]
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "values": {
+        "active": [
+          "live",
+          "current",
+          "open"
+        ],
+        "paused": [
+          "on hold",
+          "hold",
+          "suspended"
+        ],
+        "closed": [
+          "cancelled",
+          "canceled",
+          "inactive",
+          "churned"
+        ]
+      }
+    },
+    {
+      "name": "marketing_opt_in",
+      "type": "boolean",
+      "aliases": [
+        "newsletter",
+        "marketing consent"
+      ]
+    }
+  ]
+}

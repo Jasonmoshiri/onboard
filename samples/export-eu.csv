@@ -1,0 +1,41 @@
+Cust #;Given Name;LNAME;Email;Phone;Date of Birth;Address Line 2;Joined;COUNTRY_NAME;Total Spend;Status;Marketing Consent
+C-10000;Diego;van der Berg;diego.vanderberg0@example.org;(976) 555-0111;;Ashland, OR 04420;12.05.2013;US;19.642,03;Live;x
+C-10001;Emeka;Bauer;emeka.bauer1@example.net;(741) 555-0112;31.01.1959;Burlington, VT 15274;04.08.2014;US;6.691,57;Live;
+C-10002;Owen;Haddad;owen.haddad2@example.org;1-564-555-0161;09.06.1987;Lexington, KY 55637;16.05.2021;US;7.558,09;Live;
+C-10003;Liam;Okafor;liam.okafor3@example.org;786.555.0113;26.12.1997;Newport, RI 25940;25.06.2023;US;1.905,20;Live;x
+C-10004;Marco;Lindqvist;marco.lindqvist4@example.org;+49302691083;21.02.1940;Berlin, DE 10115;04.05.2012;DE;2.790,03;Live;
+C-10005;Ingrid;Walsh;ingrid.walsh5@example.net;+1 723 555 0108;15.07.1957;Lexington, KY 02692;17.08.2012;US;4.321,81;Live;
+C-10006;Mei;Carter;mei.carter6@example.org;;23.06.1946;Dover, DE 01430;02.01.2019;US;18.031,33;Cancelled;x
+C-10007;Yusuf;Moreau;yusuf.moreau7@example.com;416-555-0173;09.11.1949;Toronto, ON M5V 2T6;21.08.2014;CA;23.576,81;Live;x
+C-10008;Tariq;Mensah;tariq.mensah8@example.com;;25.12.1961;Georgetown, TX 57681;22.01.2010;US;3.225,41;Live;x
+C-10009;Liam;Silva;liam.silva9@example.org;416.555.0106;11.08.1959;Toronto, ON M5V 2T6;06.05.2012;CA;11.066,07;Live;
+C-10010;Lucia;Carter;lucia.carter10@example.org;237.555.0103;29.10.1977;Hudson, NY 78796;21.03.2024;US;21.855,20;Cancelled;x
+C-10011;Yusuf;Okafor;yusuf.okafor11@example.net;(863) 555-0124;21.04.1964;Fairview, TN 04550;14.02.2011;US;7.162,71;On hold;x
+C-10012;Olivia;Mensah;olivia.mensah12@example.org;604.555.0125;24.02.1998;Vancouver, BC V6B 1A1;31.05.2008;CA;12.345,88;Live;
+C-10013;Inès;de la Cruz;ines.delacruz13@example.net;1-737-555-0119;10.05.1966;Salem, MA 49882;17.08.2019;US;22.309,94;Live;
+C-10014;Kofi;Larsen;kofi.larsen14@example.org;1-443-555-0102;04.12.1988;Milton, PA 04947;13.04.2008;US;3.339,96;Live;x
+C-10015;Priya;Haddad;priya.haddad15@example.org;(514) 555-0188;01.08.1974;Ashland, OR 66607;03.10.2015;US;13.943,97;Cancelled;
+C-10016;José;Reyes;jose.reyes16@example.net;4855550187;10.12.1946;Marion, OH 05944;17.06.2022;US;18.405,25;Live;
+C-10017;Priya;Okafor;priya.okafor17@example.org;(915) 555-0107;21.11.1947;Springfield, IL 28179;15.08.2010;US;3.594,70;On hold;x
+C-10018;Nora;Silva;nora.silva18@example.net;1-685-555-0156;15.11.1955;Marion, OH 33206;27.04.2021;US;1.298,82;Live;
+C-10019;Noah;Carter;noah.carter19@example.com;;17.12.1949;Hudson, NY 81222;30.10.2023;US;17.101,21;Live;x
+C-10020;Tariq;Garcia;tariq.garcia20@example.org;1-776-555-0184;05.09.1984;Milton, PA 01196;10.06.2018;US;16.399,77;Live;x
+C-10021;Chloe;Patel;chloe.patel21@example.org;1-527-555-0162;26.03.1955;Hudson, NY 23912;31.05.2023;US;23.383,63;Live;
+C-10022;Lucia;Osei;lucia.osei22@example.net;(650) 555-0137;08.05.1995;Franklin, NH 55998;02.06.2010;US;10.635,13;Live;x
+C-10023;Lucas;Ahmed;lucas.ahmed23@example.org;020 7946 0864;03.04.1992;London, GB SW1A 1AA;05.01.2012;GB;24.303,05;On hold;x
+C-10024;Priya;Romero;priya.romero24@example.com;(862) 555-0108;08.12.1945;Fairview, TN 45189;05.10.2014;US;984,48;Live;x
+C-10025;Marco;Tanaka;marco.tanaka25@example.com;+1 397 555 0165;01.01.1969;Newport, RI 86398;14.02.2016;US;11.653,05;Live;x
+C-10026;Ethan;Lindqvist;ethan.lindqvist26@example.net;9645550105;09.10.1958;Oxford, MS 41167;18.07.2019;US;3.341,84;Live;x
+C-10027;Amara;Bennett;amara.bennett27@example.net;+49306140709;05.10.1979;Berlin, DE 10115;26.05.2020;DE;14.349,40;Live;
+C-10028;Aisha;Moreau;aisha.moreau28@example.org;+1 366 555 0129;19.12.1951;Salem, MA 60919;07.08.2013;US;2.243,37;Live;
+C-10029;Sofia;Bennett;sofia.bennett29@example.org;336-555-0197;16.02.1942;Dover, DE 72108;19.07.2015;US;12.031,70;Live;
+C-10030;Mia;Bauer;mia.bauer30@example.org;+1 693 555 0124;11.12.1942;Ashland, OR 17809;09.01.2008;US;3.990,32;On hold;
+C-10031;Yusuf;Quinn;yusuf.quinn31@example.org;278.555.0161;11.10.1981;Springfield, IL 65820;15.05.2016;US;13.380,85;Live;x
+C-10032;Lucia;Haddad;lucia.haddad32@example.net;592-555-0135;26.11.1940;Georgetown, TX 85506;06.08.2012;US;14.535,22;Live;x
+C-10033;Sofia;Larsen;sofia.larsen33@example.com;+1 243 555 0167;27.03.1940;Milton, PA 96236;22.04.2011;US;11.588,47;Live;
+C-10034;Aisha;Novak;aisha.novak34@example.org;512.555.0183;30.10.1979;Milton, PA 81487;08.04.2019;US;1.651,78;Cancelled;x
+C-10035;Hana;de la Cruz;hana.delacruz35@example.org;8315550198;08.04.1950;Clinton, NJ 51953;10.08.2016;US;5.425,68;Cancelled;
+C-10036;Marco;Reyes;marco.reyes36@example.org;+1 863 555 0184;20.01.1999;Arlington, VA 31498;29.07.2020;US;17.840,02;Live;x
+C-10037;Leila;Walsh;leila.walsh37@example.com;020 7946 0648;30.06.1948;London, GB SW1A 1AA;22.11.2023;GB;9.059,82;Live;
+C-10038;Sofia;de la Cruz;sofia.delacruz38@example.com;020 7946 0743;28.02.1947;London, GB SW1A 1AA;09.12.2018;GB;169,84;Cancelled;
+C-10039;José;Fischer;jose.fischer39@example.net;8815550156;24.06.1941;Lexington, KY 52539;24.02.2013;US;2.730,55;Live;

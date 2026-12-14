@@ -1,0 +1,41 @@
+Member ID,Name,EMAIL_ADDR,PHONE_1,Birthday,Start Dt,CITY_NAME,STATE_CODE,Zip,COUNTRY_NAME,LTV,Status,Newsletter
+C-10000,Arjun Novak,arjun.novak0@example.com,562.555.0135,1956-05-02,2016-09-25,Georgetown,TX,02718,US,"$19,928.67",1,true
+C-10001,Ravi Kim,ravi.kim1@example.com,6045550137,1968-02-20,2012-06-17,Vancouver,BC,V6B 1A1,CA,USD 16945.76,1,false
+C-10002,Kofi Carter,kofi.carter2@example.org,687-555-0175,1940-04-20,2021-05-14,Salem,MA,44496,US,USD 8447.42,1,true
+C-10003,Aisha Novak,aisha.novak3@example.org,,1977-07-29,2016-03-18,Springfield,IL,06859,US,USD 21030.85,3,true
+C-10004,Lucas Kim,lucas.kim4@example.org,,1992-11-28,2024-10-13,Milton,PA,47503,US,"$9,182.43",1,false
+C-10005,Lucia Duarte,lucia.duarte5@example.com,1-349-555-0187,1968-06-02,2014-11-13,Arlington,VA,09931,US,"$1,954.91",1,true
+C-10006,Ethan Duarte,ethan.duarte6@example.com,6685550183,1977-11-02,2011-04-07,Franklin,NH,46066,US,USD 22901.73,1,true
+C-10007,Björn Bauer,bjorn.bauer7@example.org,+1 847 555 0118,1980-08-26,2021-11-30,Oxford,MS,08703,US,USD 24400.19,1,false
+C-10008,Elena Novak,elena.novak8@example.net,490-555-0163,1970-05-14,2012-01-15,Marion,OH,70697,US,"$6,807.75",2,false
+C-10009,Zoë McAllister,zoe.mcallister9@example.org,653-555-0183,1956-01-10,2021-01-08,Arlington,VA,35715,US,USD 11857.6,1,false
+C-10010,Chloe Silva,chloe.silva10@example.org,+1 956 555 0142,1986-06-26,2011-03-08,Oxford,MS,23606,US,"$4,154.32",1,false
+C-10011,Zara Duarte,zara.duarte11@example.com,(613) 555-0125,1954-05-10,2021-02-25,Oxford,MS,73510,US,"$16,252.93",2,false
+C-10012,Hana Kowalski,hana.kowalski12@example.com,+1 580 555 0104,1977-04-10,2018-06-08,Burlington,VT,08907,US,"$16,563.10",3,true
+C-10013,Chloe Moreau,chloe.moreau13@example.org,1-416-555-0188,1989-02-04,2016-05-20,Toronto,ON,M5V 2T6,CA,USD 13748.32,1,false
+C-10014,Chloe Walsh,chloe.walsh14@example.com,928-555-0120,1993-06-18,2016-08-01,Newport,RI,49423,US,USD 23930.31,3,true
+C-10015,Mei Garcia,mei.garcia15@example.com,+1 604 555 0141,1996-06-21,2020-08-27,Vancouver,BC,V6B 1A1,CA,"$10,792.09",2,false
+C-10016,Zara Duarte,zara.duarte16@example.net,+1 250 555 0139,1984-02-12,2014-06-04,Ashland,OR,55459,US,$594.37,1,true
+C-10017,Felix Carter,felix.carter17@example.net,5725550134,1953-11-19,2024-03-07,Franklin,NH,01602,US,"$7,329.71",3,true
+C-10018,Liam Kim,liam.kim18@example.com,,1972-05-22,2023-04-16,Burlington,VT,96849,US,"$14,770.12",1,true
+C-10019,Rosa de la Cruz,rosa.delacruz19@example.com,+1 960 555 0187,,2012-05-28,Auburn,CA,07315,US,"$11,627.12",2,false
+C-10020,Aisha Quinn,aisha.quinn20@example.com,(464) 555-0174,1988-07-27,2009-02-01,Lexington,KY,06418,US,"$5,750.48",1,false
+C-10021,Olivia Moreau,olivia.moreau21@example.org,3275550137,2003-04-26,2017-10-27,Georgetown,TX,85638,US,"$15,265.30",1,true
+C-10022,Mei Alvarez,mei.alvarez22@example.org,4115550155,1948-03-15,2015-01-20,Newport,RI,53236,US,"$12,236.09",1,false
+C-10023,Mateo Brennan,mateo.brennan23@example.com,618-555-0170,1961-02-20,2013-09-13,Lexington,KY,29913,US,USD 7086.06,1,false
+C-10024,Owen Okafor,owen.okafor24@example.org,(325) 555-0164,1993-04-15,2018-03-04,Fairview,TN,05711,US,USD 21923.17,1,false
+C-10025,Mia Romero,mia.romero25@example.com,1-604-555-0195,1950-05-31,2009-11-17,Vancouver,BC,V6B 1A1,CA,"$16,626.57",1,true
+C-10026,Elena Ahmed,elena.ahmed26@example.com,7925550137,1996-08-21,2017-09-20,Marion,OH,95728,US,USD 9055.46,2,false
+C-10027,Olivia O'Neill,olivia.oneill27@example.org,7105550154,1982-03-08,2014-09-28,Riverton,WY,64044,US,USD 15486.63,1,true
+C-10028,Olivia Larsen,olivia.larsen28@example.org,+49303552048,,2013-09-12,Berlin,,10115,DE,"$20,460.65",3,false
+C-10029,Arjun Ahmed,arjun.ahmed29@example.com,,1966-02-11,2018-03-07,Milton,PA,21443,US,USD 18232.45,1,true
+C-10030,Inès Moreau,ines.moreau30@example.net,6185550193,,2018-07-01,Ashland,OR,48377,US,"$6,013.33",1,false
+C-10031,Ava Fischer,ava.fischer31@example.org,,1946-05-22,2013-04-25,Oxford,MS,05360,US,"$12,279.01",1,false
+C-10032,Mia Nguyen,mia.nguyen32@example.com,+1 532 555 0189,1985-08-18,2022-05-14,Ashland,OR,05928,US,USD 13282.73,1,true
+C-10033,Søren Patel,sren.patel33@example.org,9645550173,1973-10-15,2019-09-18,Springfield,IL,47873,US,"$18,140.97",3,true
+C-10034,Amara Bennett,amara.bennett34@example.org,4265550168,1947-05-10,2018-07-30,Arlington,VA,42009,US,"$2,108.12",1,false
+C-10035,Diego Nguyen,diego.nguyen35@example.com,(850) 555-0148,1989-11-20,2008-01-01,Dover,DE,02177,US,"$16,352.45",2,true
+C-10036,Mia Petrov,mia.petrov36@example.com,349-555-0121,1952-04-27,2013-11-21,Marion,OH,43110,US,USD 8080.34,1,true
+C-10037,Lucas Nguyen,lucas.nguyen37@example.org,+49305331340,1994-11-27,2008-05-16,Berlin,,10115,DE,USD 10722.58,1,true
+C-10038,Sofia Silva,sofia.silva38@example.org,8255550142,,2017-12-31,Salem,MA,57958,US,"$11,524.93",1,true
+C-10039,Rosa Novak,rosa.novak39@example.org,1-236-555-0100,1942-12-13,2020-12-09,Georgetown,TX,55979,US,"$17,626.42",1,true

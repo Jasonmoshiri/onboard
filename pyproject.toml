@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onboard"
+version = "0.1.0"
+description = "Get a customer's messy export into your format: columns matched with evidence, values converted, uncertain parts flagged for a person, and the result saved as a mapping that runs again with no AI."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jason Moshiri" }]
+keywords = ["data-onboarding", "csv", "excel", "schema-matching", "data-cleaning", "etl", "llm", "human-in-the-loop"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Database",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+onboard = "onboard.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Jasonmoshiri/onboard"
+
+[tool.setuptools.packages.find]
+where = ["src"]
